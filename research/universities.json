@@ -1,0 +1,613 @@
+[
+  {
+    "name": "Manipal Academy of Higher Education",
+    "city": "Manipal, Karnataka",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "evidence": [
+      "The university describes an institution-wide AI learning initiative.",
+      "Official admissions information spans engineering, medicine, management, humanities, design and other professional disciplines.",
+      "Named participating units are in Manipal and Bengaluru; the university also lists Mangalore units.",
+      "A dated university announcement names Microsoft and Hitachi Systems India."
+    ],
+    "url": "https://cia.manipal.edu/mu/news-events/five-microsoft-labs-to-transform-ai-learning-and-innovation-acro.html",
+    "extra_url": "https://www.manipal.edu/admissions/international-admissions",
+    "pilot": "Public course handbooks in one management or law school; keep any later confidential corpus separate.",
+    "risk": "Existing Microsoft relationship. Position private document retrieval as a complementary bounded workflow.",
+    "campus_url": "https://www.manipal.edu/admissions/international-admissions",
+    "checked_on": "2026-12-27",
+    "score": 100.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 1
+  },
+  {
+    "name": "SRM Institute of Science and Technology",
+    "city": "Kattankulathur, Tamil Nadu",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "evidence": [
+      "Computational Intelligence programmes include AI and Data Science.",
+      "The 2024-25 annual report lists six academic faculties.",
+      "The annual report lists six domestic campuses within SRMIST.",
+      "The engineering prospectus describes NVIDIA AI and AWS lab infrastructure."
+    ],
+    "url": "https://webstor.srmist.edu.in/web_assets/downloads/2026/ugc-annual-report-2024-25.pdf",
+    "extra_url": "https://webstor.srmist.edu.in/web_assets/downloads/2025/engineering-and-technology-2025-26-prospectus.pdf",
+    "pilot": "One computing department and one academic administration office; compare time to answer course-policy queries.",
+    "risk": "Existing vendors and technical teams. Exclude SRM AP and Haryana, which are separate universities.",
+    "checked_on": "2026-12-27",
+    "score": 100.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 2
+  },
+  {
+    "name": "JAIN (Deemed-to-be University)",
+    "city": "Bengaluru, Karnataka",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "evidence": [
+      "The official collaboration page names a CSE AI/ML pathway.",
+      "The same page covers engineering, commerce and management partnerships; the university lists other schools.",
+      "The engineering Global Campus and city academic units create at least two sites.",
+      "Official pages name Intel, WileyNxt, Miles Education and LinkedIn collaborations."
+    ],
+    "url": "https://www.jainuniversity.ac.in/about/collaborations-and-partnerships",
+    "extra_url": "https://set.jainuniversity.ac.in/news/signing-of-mou-with-intel",
+    "pilot": "Engineering handbooks and a commerce course catalogue, with collection-specific answers.",
+    "risk": "Crowded partner landscape; qualify the exact unmet workflow before proposing a pilot.",
+    "checked_on": "2026-12-27",
+    "score": 97.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 3
+  },
+  {
+    "name": "Amrita Vishwa Vidyapeetham",
+    "city": "Coimbatore, Tamil Nadu",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "evidence": [
+      "Dedicated AI and AI & Data Science programme categories.",
+      "Engineering, medicine, business, law and arts are listed.",
+      "Multiple Indian campuses are listed under the same university.",
+      "Research centres and Live-in-Labs give a visible applied-project route."
+    ],
+    "url": "https://www.amrita.edu/",
+    "pilot": "Two departments, separate syllabus and policy collections; verify permission boundaries.",
+    "risk": "Strong internal research capacity. Demonstrate operational usefulness rather than another generic AI lab.",
+    "checked_on": "2026-12-27",
+    "score": 94.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 4
+  },
+  {
+    "name": "CHRIST (Deemed to be University)",
+    "city": "Bengaluru, Karnataka",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "evidence": [
+      "An official campus programme page describes a B.Tech in AI and Machine Learning.",
+      "Architecture, business, commerce, education, engineering, humanities and law are listed.",
+      "The official site lists multiple Bengaluru and other Indian campuses.",
+      "CHRIST Consulting and institutional centres provide a visible applied-project route."
+    ],
+    "url": "https://christuniversity.in/",
+    "pilot": "Campus-specific programme FAQs across two schools, keeping admission policies versioned.",
+    "risk": "High similarity between campus programme titles can cause wrong-campus answers.",
+    "extra_url": "https://brc.christuniversity.in/courses/NTM2",
+    "checked_on": "2026-12-27",
+    "score": 94.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 5
+  },
+  {
+    "name": "GITAM",
+    "city": "Visakhapatnam, Andhra Pradesh",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "evidence": [
+      "A university research page identifies an AI and Data Science Engineering department.",
+      "The website lists 14 disciplines.",
+      "The website states four campuses.",
+      "Cross-disciplinary funded research projects and an entrepreneurship ecosystem are visible."
+    ],
+    "url": "https://www.gitam.edu/",
+    "extra_url": "https://www.gitam.edu/research/research-projects/indian-performance-traditions-for-mental-health-and-learning",
+    "pilot": "One campus first, then replicate a versioned handbook collection to another campus.",
+    "risk": "Multi-campus ownership can slow approvals; confirm one accountable pilot sponsor.",
+    "checked_on": "2026-12-27",
+    "score": 94.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 6
+  },
+  {
+    "name": "Symbiosis International",
+    "city": "Pune, Maharashtra",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      5,
+      4
+    ],
+    "evidence": [
+      "The official 2026-27 calendar lists AI and AI/ML programmes.",
+      "The official AI institute brochure lists nine academic domains.",
+      "The university network includes constituent institutes across multiple Indian cities.",
+      "Constituent specialist institutes provide a visible applied-project and research route."
+    ],
+    "url": "https://apps.siu.edu.in/acadcal/webview/2026-2027",
+    "extra_url": "https://saii.edu.in/assets/pdf/SAII-Brochure-20-Jan-Final%20.pdf",
+    "pilot": "AI institute and one non-computing constituent institute; measure answers across different handbooks.",
+    "risk": "Institute-level and university-level permissions may differ. Confirm contracting entity first.",
+    "checked_on": "2026-12-27",
+    "score": 94.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 7
+  },
+  {
+    "name": "SASTRA Deemed University",
+    "city": "Thanjavur, Tamil Nadu",
+    "type": "Privately managed deemed university",
+    "scores": [
+      4,
+      5,
+      5,
+      5
+    ],
+    "evidence": [
+      "The official menu includes SASTRA AI and computing programmes.",
+      "The university lists multiple schools and programme areas.",
+      "Thanjavur, Kumbakonam and Chennai sites are linked.",
+      "The official homepage names the SASTRA-TCS innovation route."
+    ],
+    "url": "https://www.sastra.edu/",
+    "pilot": "Search verified academic regulations and course catalogues with explicit edition labels.",
+    "risk": "Advanced internal technology capability may favour building internally. Demonstrate maintenance savings.",
+    "checked_on": "2026-12-27",
+    "score": 94.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 8
+  },
+  {
+    "name": "Bennett University",
+    "city": "Greater Noida, Uttar Pradesh",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      5
+    ],
+    "evidence": [
+      "The official site lists a School of Artificial Intelligence and UG/PG AI programmes.",
+      "Nine school routes span computing, engineering, business, law, design, liberal arts and media.",
+      "One Greater Noida campus is used in this scoring.",
+      "The programme list includes a named MAX Healthcare AI collaboration and an innovation centre."
+    ],
+    "url": "https://www.bennett.edu.in/",
+    "pilot": "Public AI school and law school handbooks with unsupported-query refusal tests.",
+    "risk": "The AI school may already have assistants; demonstrate source accuracy and offline operation.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 9
+  },
+  {
+    "name": "Chandigarh University, Punjab",
+    "city": "Mohali, Punjab",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      5
+    ],
+    "evidence": [
+      "The official programme menu includes CSE AI and Data Science programmes.",
+      "Many professional domains are listed, including law, business, computing and health.",
+      "Punjab is scored as one university account; the UP-branded campus is excluded pending entity verification.",
+      "Several industry-collaborated programmes are explicitly listed."
+    ],
+    "url": "https://www.cuchd.in/",
+    "pilot": "Curriculum answers plus source-linked placement-preparation FAQs for one department.",
+    "risk": "Confirm whether any existing group relationship exists before commercial outreach.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 10
+  },
+  {
+    "name": "Chitkara University, Punjab",
+    "city": "Rajpura, Punjab",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      5
+    ],
+    "evidence": [
+      "The catalogue lists AI/ML, AI and Future Technologies, and AI-related business programmes.",
+      "Engineering, business, design, law, health, pharmacy and other institutions are listed.",
+      "Only the Punjab university is counted as this account.",
+      "The official programme menu names Microsoft and other industry-linked pathways."
+    ],
+    "url": "https://www.chitkara.edu.in/",
+    "pilot": "Course and placement-preparation handbook assistant in one computing cohort.",
+    "risk": "The Himachal Pradesh university is a separate account. Existing AI partnerships raise the proof bar.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 11
+  },
+  {
+    "name": "Lovely Professional University",
+    "city": "Phagwara, Punjab",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      5
+    ],
+    "evidence": [
+      "Computing programme routes include AI-related industry and specialised programmes.",
+      "The official menu spans engineering, agriculture, design, media, law and business.",
+      "The Phagwara campus alone is used as this account scope.",
+      "Industry-collaborative programmes, live projects and industry immersion are explicitly listed."
+    ],
+    "url": "https://www.lpu.in/",
+    "pilot": "One large course handbook collection and an administrative FAQ collection, scored separately.",
+    "risk": "Large programme variety raises edition and programme ambiguity; require filters before rollout.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 12
+  },
+  {
+    "name": "Sharda University",
+    "city": "Greater Noida, Uttar Pradesh",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      5
+    ],
+    "evidence": [
+      "The official programme page describes B.Tech AI/ML and university-wide AI integration.",
+      "The AI-for-All document covers multiple professional schools.",
+      "Only Greater Noida is scored; other Sharda-branded universities are excluded.",
+      "The official Vivo MoU announcement names the Industry Integration and Knowledge Exchange Cell."
+    ],
+    "url": "https://www.sharda.ac.in/programmes/btech-artificial-intelligence",
+    "extra_url": "https://www.sharda.ac.in/connect/news-details/vivo-mobile-india-mou-industry-academia-collaboration",
+    "pilot": "A source-grounded FAQ assistant in one school through an academic and IT sponsor.",
+    "risk": "AI-for-All describes aspirations as well as activities; do not treat all proposed labs as installed.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 13
+  },
+  {
+    "name": "Amity University Uttar Pradesh",
+    "city": "Noida, Uttar Pradesh",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "evidence": [
+      "The official programme catalogue includes AI and related computing subjects.",
+      "The Noida university lists broad professional and research disciplines.",
+      "Noida and Lucknow are used as the conservative AUUP scope, not all Amity-branded universities.",
+      "Industry-collaborative and research programmes are publicly described."
+    ],
+    "url": "https://www.amity.edu/",
+    "extra_url": "https://noida.amity.edu/",
+    "pilot": "Noida computing and academic office handbooks; ask the sponsor to define the AUUP boundary.",
+    "risk": "Amity is a network of separate universities. Do not pitch group-wide procurement as one deal.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 14
+  },
+  {
+    "name": "Koneru Lakshmaiah Education Foundation",
+    "city": "Vaddeswaram, Andhra Pradesh",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "evidence": [
+      "The official menu lists Artificial Intelligence and Data Science.",
+      "Engineering, arts/science, architecture, management and other colleges are listed.",
+      "Vaddeswaram and Hyderabad are the conservative two-site account scope.",
+      "The site provides research, innovation and industry-interaction routes."
+    ],
+    "url": "https://www.kluniversity.in/",
+    "pilot": "AI department handbook assistant; evaluate policy questions before any campus-wide expansion.",
+    "risk": "Verify the current campus governance and data owner; do not infer a shared budget from branding.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 15
+  },
+  {
+    "name": "UPES",
+    "city": "Dehradun, Uttarakhand",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "evidence": [
+      "The university advertises cross-school AI learning and computing programmes.",
+      "Multiple professional schools and interdisciplinary degree choices are described.",
+      "Bidholi and Kandoli form the two-site scope.",
+      "The Runway incubator and global progression partnerships are publicly visible."
+    ],
+    "url": "https://www.upes.ac.in/",
+    "pilot": "Student-facing academic handbook queries across computing and business.",
+    "risk": "A cross-school AI initiative already exists. Test a specific service problem rather than sell AI in general.",
+    "campus_url": "https://www.upes.ac.in/campus-life",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 16
+  },
+  {
+    "name": "Vellore Institute of Technology",
+    "city": "Vellore, Tamil Nadu",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "evidence": [
+      "The official site lists AI/ML and Data Science postgraduate admissions.",
+      "Engineering, science, business, design and social-work offerings are visible.",
+      "Use Vellore and Chennai only for this account scope.",
+      "The site links a technology business incubator and centres for teaching and innovation."
+    ],
+    "url": "https://vit.ac.in/",
+    "pilot": "Answer curriculum queries in Vellore, then test the same deployment in Chennai with distinct collections.",
+    "risk": "VIT-AP and VIT Bhopal are separate universities; group branding does not establish common procurement.",
+    "checked_on": "2026-12-27",
+    "score": 91.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 17
+  },
+  {
+    "name": "Birla Institute of Technology and Science, Pilani",
+    "city": "Pilani, Rajasthan",
+    "type": "Privately managed deemed university",
+    "scores": [
+      4,
+      4,
+      5,
+      5
+    ],
+    "evidence": [
+      "Computing, mathematics and AI-related higher-degree routes provide technical sponsorship potential.",
+      "Engineering, sciences, economics, pharmacy and management are listed.",
+      "Pilani, Goa and Hyderabad give at least three domestic campuses without counting Dubai.",
+      "The Practice School and work-integrated programmes show established industry interfaces."
+    ],
+    "url": "https://www.bits-pilani.ac.in/",
+    "pilot": "Versioned degree regulations and course-transfer FAQs, evaluated by an academic office.",
+    "risk": "Sophisticated internal systems and a long approval path; propose one bounded workflow.",
+    "checked_on": "2026-12-27",
+    "score": 89.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 18
+  },
+  {
+    "name": "Manipal University Jaipur",
+    "city": "Jaipur, Rajasthan",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      4
+    ],
+    "evidence": [
+      "The site lists separate AIML and Data Science Engineering departments.",
+      "Engineering, design, sciences, management, commerce, arts, law and health are listed.",
+      "One Jaipur campus is scored; MAHE is a separate account.",
+      "Research, internationalisation and career services provide visible implementation routes."
+    ],
+    "url": "https://jaipur.manipal.edu/",
+    "pilot": "AIML department regulations and academic services FAQ, evaluated on ambiguity and refusal.",
+    "risk": "Do not inherit MAHE's campus counts, contracts or partnerships.",
+    "checked_on": "2026-12-27",
+    "score": 85.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 19
+  },
+  {
+    "name": "Shoolini University",
+    "city": "Solan, Himachal Pradesh",
+    "type": "State private university",
+    "scores": [
+      5,
+      5,
+      2,
+      4
+    ],
+    "evidence": [
+      "The programme menu lists B.Tech AI and AI-enabled biotechnology.",
+      "Liberal arts, pharmacy, management, agriculture, law, design and sciences are listed.",
+      "One Solan campus is used in scoring.",
+      "The university lists international joint programmes and research-oriented undergraduate routes."
+    ],
+    "url": "https://shooliniuniversity.com/",
+    "pilot": "Faculty-approved academic FAQs, then a library research-guide collection.",
+    "risk": "Public programme claims do not establish a budget; identify an actual recurring support workload.",
+    "checked_on": "2026-12-27",
+    "score": 85.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 20
+  },
+  {
+    "name": "Sathyabama Institute of Science and Technology",
+    "city": "Chennai, Tamil Nadu",
+    "type": "Privately managed deemed university",
+    "scores": [
+      4,
+      5,
+      4,
+      4
+    ],
+    "evidence": [
+      "Computing and AI-related technical programmes are offered.",
+      "Engineering, architecture, pharmacy, design, law and science programme evidence appears on the site.",
+      "The homepage links an additional Sriperumbudur campus; treat approval and operation status as a qualification item.",
+      "The official homepage links its startup ecosystem and research routes."
+    ],
+    "url": "https://www.sathyabama.ac.in/",
+    "pilot": "A department handbook assistant with strict campus and regulation-year selection.",
+    "risk": "Additional-campus operating scope needs confirmation before a multi-site proposal.",
+    "checked_on": "2026-12-27",
+    "score": 85.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 21
+  },
+  {
+    "name": "Thapar Institute of Engineering and Technology",
+    "city": "Patiala, Punjab",
+    "type": "Privately managed deemed university",
+    "scores": [
+      5,
+      3,
+      2,
+      5
+    ],
+    "evidence": [
+      "The homepage announces an advanced AI and Data Science school.",
+      "Engineering and science are the main base, with a management route.",
+      "Only Patiala is counted; associated institutions are not automatically part of this account.",
+      "A named NVIDIA partnership is prominently described."
+    ],
+    "url": "https://www.thapar.edu/",
+    "pilot": "A curriculum and lab-manual assistant for the AI school with a held-out test set.",
+    "risk": "An existing advanced AI partnership makes generic training pitches weak.",
+    "checked_on": "2026-12-27",
+    "score": 81.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 22
+  },
+  {
+    "name": "Shiv Nadar University, Delhi NCR",
+    "city": "Greater Noida, Uttar Pradesh",
+    "type": "Privately managed deemed university",
+    "scores": [
+      4,
+      4,
+      2,
+      5
+    ],
+    "evidence": [
+      "The CSE department lists AI/ML and Data Science specialisations.",
+      "The undergraduate brochure lists engineering, humanities/social sciences, natural sciences and management.",
+      "The Delhi NCR campus is scored alone; SNU Chennai is a separate university.",
+      "The engineering school names Samsung, HPE, Dassault, BPCL and other industry relationships."
+    ],
+    "url": "https://snu.ac.in/schools/school-of-engineering/departments/department-of-computer-science-and-engineering/",
+    "extra_url": "https://www.snu.ac.in/schools/school-of-engineering/",
+    "pilot": "Research administration and academic regulations over public documents, with exact evidence references.",
+    "risk": "Research strength is not proof of purchase intent; qualify an operational sponsor.",
+    "checked_on": "2026-12-27",
+    "score": 80.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 23
+  },
+  {
+    "name": "KIIT Deemed to be University",
+    "city": "Bhubaneswar, Odisha",
+    "type": "Privately managed deemed university",
+    "scores": [
+      4,
+      5,
+      2,
+      4
+    ],
+    "evidence": [
+      "Computing and AI-related research routes are publicly visible.",
+      "The university lists engineering and multiple professional schools.",
+      "Bhubaneswar academic sites are treated as one city deployment, not independent campuses.",
+      "KIIT Technology Business Incubator provides an established applied-project route."
+    ],
+    "url": "https://kiit.ac.in/",
+    "pilot": "Computing syllabus retrieval and one non-sensitive academic office collection.",
+    "risk": "Do not count KIIT and KISS populations together or imply they share a purchasing decision.",
+    "checked_on": "2026-12-27",
+    "score": 79.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 24
+  },
+  {
+    "name": "DIT University",
+    "city": "Dehradun, Uttarakhand",
+    "type": "State private university",
+    "scores": [
+      4,
+      4,
+      2,
+      4
+    ],
+    "evidence": [
+      "The official CSE tracks include AI/ML/robotics, data analytics and edge computing.",
+      "The site lists multiple schools beyond computing.",
+      "One Dehradun campus is used in scoring.",
+      "The university lists collaborations, employment enhancement and an incubation route."
+    ],
+    "url": "https://www.dituniversity.edu.in/",
+    "pilot": "CSE curriculum and student-service FAQs on a standard CPU laptop.",
+    "risk": "Smaller technical scope may limit contract size; start with measured staff time saved.",
+    "checked_on": "2026-12-27",
+    "score": 74.0,
+    "source_status": "Public official website. Institution claims, not independently audited.",
+    "rank": 25
+  }
+]

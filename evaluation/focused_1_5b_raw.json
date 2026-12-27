@@ -1,0 +1,1455 @@
+{
+  "started_utc": "2026-12-27T14:31:04.880429+00:00",
+  "updated_utc": "2026-12-27T14:34:14.196582+00:00",
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 16
+  },
+  "model": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "temperature": 0,
+  "seed": 42,
+  "chunk_words": 160,
+  "overlap_words": 30,
+  "top_k": 5,
+  "max_tokens": 180,
+  "memory_definition": "Peak sampled simultaneous working sets of evaluation Python process plus model server, every 50ms; browser excluded; not whole-system RAM.",
+  "rows": [
+    {
+      "id": "E01",
+      "difficulty": "easy",
+      "question": "What is the course code for Machine Learning?",
+      "expected_answer": "AL3451.",
+      "gold_pages": [
+        6,
+        80
+      ],
+      "answer": "AL3451",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 229,
+        "total_tokens": 235
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 438,
+          "page": 80,
+          "text": "AL3451 MACHINE LEARNING L T P C 3 0 0 3 COURSE OBJECTIVES: \uf0b7 To understand the basic concepts of machine learning. \uf0b7 To understand and build supervised learning models. \uf0b7 To understand and build unsupervised learning models. \uf0b7 To evaluate the algorithms based on corresponding metrics identified",
+          "course_code": "AL3451",
+          "score": 1.252002,
+          "term_coverage": 0.667
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 2.683,
+      "peak_combined_rss_mib": 1378.25,
+      "memory_samples": 46,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E02",
+      "difficulty": "easy",
+      "question": "How many total credits are specified for the B.Tech Artificial Intelligence and Data Science programme?",
+      "expected_answer": "163 credits.",
+      "gold_pages": [
+        8,
+        19
+      ],
+      "answer": "The B.Tech Artificial Intelligence and Data Science programme specifies 33 credits for the course.",
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 749,
+        "total_tokens": 769
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 20,
+          "page": 6,
+          "text": "SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451",
+          "course_code": null,
+          "score": 0.052787,
+          "term_coverage": 0.429
+        },
+        {
+          "id": 399,
+          "page": 71,
+          "text": "COURSE OUTCOMES: At the end of this course, the students will be able to: CO1: Explain intelligent agent frameworks CO2: Apply problem solving techniques CO3: Apply game playing and CSP techniques CO4: Perform logical reasoning CO5: Perform probabilistic reasoning under uncertainty TOTAL:45 PERIODS TEXT BOOKS: 1. Stuart Russell and Peter Norvig, \u201cArtificial Intelligence \u2013 A Modern Approach\u201d, Fourth Edition, Pearson Education, 2021. REFERENCES 1. Dan W. Patterson, \u201cIntroduction to AI and ES\u201d, Pearson Education,2007 2. Kevin Night, Elaine Rich, and Nair B., \u201cArtificial Intelligence\u201d, McGraw Hill, 2008 3. Patrick H. Winston, \"Artificial Intelligence\", Third Edition, Pearson Education, 2006 4. Deepak Khemani, \u201cArtificial Intelligence\u201d, Tata McGraw Hill Education, 2013. 5. http://nptel.ac.in/",
+          "course_code": "AL3391",
+          "score": -0.027742000000000003,
+          "term_coverage": 0.143
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 9.555,
+      "peak_combined_rss_mib": 1385.29,
+      "memory_samples": 161,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E03",
+      "difficulty": "easy",
+      "question": "What is the course code for Problem Solving and Python Programming Laboratory?",
+      "expected_answer": "GE3171.",
+      "gold_pages": [
+        5,
+        47
+      ],
+      "answer": "GE3171",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 259,
+        "total_tokens": 265
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 189,
+          "page": 36,
+          "text": "GE3171 PROBLEM SOLVING AND PYTHON PROGRAMMING LABORATORY L T P C 0 0 4 2 COURSE OBJECTIVES: \uf0b7 To understand the problem solving approaches. \uf0b7 To learn the basic programming constructs in Python. \uf0b7 To practice various computing strategies for Python-based solutions to real world problems. \uf0b7 To use Python data structures - lists, tuples, dictionaries. \uf0b7 To do input/output with files in Python.",
+          "course_code": "GE3171",
+          "score": 1.312258,
+          "term_coverage": 0.833
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 2.952,
+      "peak_combined_rss_mib": 1406.99,
+      "memory_samples": 50,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E04",
+      "difficulty": "easy",
+      "question": "In which semester is AD3501 Deep Learning listed?",
+      "expected_answer": "Semester V.",
+      "gold_pages": [
+        7
+      ],
+      "answer": "I could not find that in the supplied syllabus.",
+      "usage": {},
+      "finish_reason": "no_retrieval",
+      "method": "focused",
+      "sources": [],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": true,
+      "elapsed_s": 0.062,
+      "peak_combined_rss_mib": 1407.1,
+      "memory_samples": 1,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E05",
+      "difficulty": "easy",
+      "question": "How many credits does AD3811 Project Work / Internship carry?",
+      "expected_answer": "10 credits.",
+      "gold_pages": [
+        8
+      ],
+      "answer": "10 credits",
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 264,
+        "total_tokens": 268
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 29,
+          "page": 8,
+          "text": "S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII.",
+          "course_code": null,
+          "score": 0.092787,
+          "term_coverage": 0.5
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 3.014,
+      "peak_combined_rss_mib": 1407.89,
+      "memory_samples": 50,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E06",
+      "difficulty": "easy",
+      "question": "What is the course code for Human Values and Ethics?",
+      "expected_answer": "GE3791.",
+      "gold_pages": [
+        8
+      ],
+      "answer": "GE3791",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 252,
+        "total_tokens": 258
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 609,
+          "page": 102,
+          "text": "GE3791 HUMAN VALUES AND ETHICS L T P C 2 0 0 2 COURSE DESCRIPTION This course aims to provide a broad understanding about the modern values and ethical principles that have evolved and are enshrined in the Constitution of India with regard to the democratic, secular and scientific aspects. The course is designed for undergraduate students so that they could study, understand and apply these values in their day to day life.",
+          "course_code": "GE3791",
+          "score": 1.2722660000000001,
+          "term_coverage": 0.75
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 2.921,
+      "peak_combined_rss_mib": 1408.65,
+      "memory_samples": 50,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E07",
+      "difficulty": "easy",
+      "question": "Which unit of AL3391 Artificial Intelligence covers probabilistic reasoning?",
+      "expected_answer": "Unit V.",
+      "gold_pages": [
+        71
+      ],
+      "answer": "Unit V",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 561,
+        "total_tokens": 564
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 393,
+          "page": 71,
+          "text": "AL3391 ARTIFICIAL INTELLIGENCE L T P C 3 0 0 3 COURSE OBJECTIVES: The main objectives of this course are to: \uf0b7 Learn the basic AI approaches \uf0b7 Develop problem solving agents \uf0b7 Perform logical and probabilistic reasoning",
+          "course_code": "AL3391",
+          "score": 0.092258,
+          "term_coverage": 0.667
+        },
+        {
+          "id": 398,
+          "page": 71,
+          "text": "UNIT V PROBABILISTIC REASONING 9 Acting under uncertainty \u2013 Bayesian inference \u2013 na\u00efve Bayes models. Probabilistic reasoning \u2013 Bayesian networks \u2013 exact inference in BN \u2013 approximate inference in BN \u2013 causal networks.",
+          "course_code": "AL3391",
+          "score": 0.052787,
+          "term_coverage": 0.667
+        },
+        {
+          "id": 397,
+          "page": 71,
+          "text": "UNIT IV LOGICAL REASONING 9 Knowledge-based agents \u2013 propositional logic \u2013 propositional theorem proving \u2013 propositional model checking \u2013 agents based on propositional logic. First -order logic \u2013 syntax and semantics \u2013 knowledge representation and engineering \u2013 inferences in first -order logic \u2013 forward chaining \u2013 backward chaining \u2013 resolution.",
+          "course_code": "AL3391",
+          "score": 0.03125,
+          "term_coverage": 0.333
+        },
+        {
+          "id": 399,
+          "page": 71,
+          "text": "COURSE OUTCOMES: At the end of this course, the students will be able to: CO1: Explain intelligent agent frameworks CO2: Apply problem solving techniques CO3: Apply game playing and CSP techniques CO4: Perform logical reasoning CO5: Perform probabilistic reasoning under uncertainty TOTAL:45 PERIODS TEXT BOOKS: 1. Stuart Russell and Peter Norvig, \u201cArtificial Intelligence \u2013 A Modern Approach\u201d, Fourth Edition, Pearson Education, 2021. REFERENCES 1. Dan W. Patterson, \u201cIntroduction to AI and ES\u201d, Pearson Education,2007 2. Kevin Night, Elaine Rich, and Nair B., \u201cArtificial Intelligence\u201d, McGraw Hill, 2008 3. Patrick H. Winston, \"Artificial Intelligence\", Third Edition, Pearson Education, 2006 4. Deepak Khemani, \u201cArtificial Intelligence\u201d, Tata McGraw Hill Education, 2013. 5. http://nptel.ac.in/",
+          "course_code": "AL3391",
+          "score": -0.008253999999999997,
+          "term_coverage": 0.667
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 6.412,
+      "peak_combined_rss_mib": 1410.21,
+      "memory_samples": 109,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E08",
+      "difficulty": "easy",
+      "question": "What is the course code for Text and Speech Analysis?",
+      "expected_answer": "CCS369.",
+      "gold_pages": [
+        10,
+        111
+      ],
+      "answer": "CCS369",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 295,
+        "total_tokens": 301
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 668,
+          "page": 111,
+          "text": "CCS369 TEXT AND SPEECH ANALYSIS L T P C 2 0 2 3 COURSE OBJECTIVES: \uf0b7 Understand natural language processing basics \uf0b7 Apply classification algorithms to text documents \uf0b7 Build question-answering and dialogue systems \uf0b7 Develop a speech recognition system \uf0b7 Develop a speech synthesizer UNIT I NATURAL LANGUAGE BASICS 6 Foundations of natural language processing \u2013 Language Syntax and Structure- Text Preprocessing and Wrangling \u2013 Text tokenization \u2013 Stemming \u2013 Lemmatization \u2013 Removing stop-words \u2013 Feature Engineering for Text representation \u2013 Bag of Words model- Bag of N-Grams model \u2013 TF-IDF model",
+          "course_code": "CCS369",
+          "score": 1.272002,
+          "term_coverage": 0.75
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 3.453,
+      "peak_combined_rss_mib": 1426.46,
+      "memory_samples": 56,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E09",
+      "difficulty": "easy",
+      "question": "Name the three tools named in Unit V, Hadoop Related Tools, of CCS334 Big Data Analytics.",
+      "expected_answer": "HBase, Pig and Hive.",
+      "gold_pages": [
+        96,
+        120
+      ],
+      "answer": "HBase, Pig, and Hive.",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 748,
+        "total_tokens": 757
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 557,
+          "page": 96,
+          "text": "UNIT V HADOOP RELATED TOOLS 6 Hbase \u2013 data model and implementations \u2013 Hbase clients \u2013 Hbase examples \u2013 praxis. Pig \u2013 Grunt \u2013 pig data model \u2013 Pig Latin \u2013 developing and testing Pig Latin scripts. Hive \u2013 data types and file formats \u2013 HiveQL data definition \u2013 HiveQL data manipulation \u2013 HiveQL queries. 30 PERIODS COURSE OUTCOMES: After the completion of this course, students will be able to: CO1:Describe big data and use cases from selected business domains. CO2:Explain NoSQL big data management. CO3:Install, configure, and run Hadoop and HDFS. CO4:Perform map-reduce analytics using Hadoop. CO5:Use Hadoop-related tools such as HBase, Cassandra, Pig, and Hive for big data analytics.",
+          "course_code": "CCS334",
+          "score": 0.411746,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 723,
+          "page": 120,
+          "text": "UNIT V HADOOP RELATED TOOLS 6 Hbase \u2013 data model and implementations \u2013 Hbase clients \u2013 Hbase examples \u2013 praxis. Pig \u2013 Grunt \u2013 pig data model \u2013 Pig Latin \u2013 developing and testing Pig Latin scripts. Hive \u2013 data types and file formats \u2013 HiveQL data definition \u2013 HiveQL data manipulation \u2013 HiveQL queries. 30 PERIODS COURSE OUTCOMES: After the completion of this course, students will be able to: CO1:Describe big data and use cases from selected business domains. CO2:Explain NoSQL big data management. CO3:Install, configure, and run Hadoop and HDFS. CO4:Perform map-reduce analytics using Hadoop. CO5:Use Hadoop-related tools such as HBase, Cassandra, Pig, and Hive for big data analytics.",
+          "course_code": "CCS334",
+          "score": 0.41125,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 551,
+          "page": 95,
+          "text": "CCS334 BIG DATA ANALYTICS L T P C 2 0 2 3 COURSE OBJECTIVES: \uf0b7 To understand big data. \uf0b7 To learn and use NoSQL big data management. \uf0b7 To learn mapreduce analytics using Hadoop and related tools. \uf0b7 To work with map reduce applications \uf0b7 To understand the usage of Hadoop related tools for Big Data Analytics",
+          "course_code": "CCS334",
+          "score": 0.132787,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 717,
+          "page": 119,
+          "text": "CCS334 BIG DATA ANALYTICS L T P C 2 0 2 3 OBJECTIVES: \uf0b7 To understand big data. \uf0b7 To learn and use NoSQL big data management. \uf0b7 To learn mapreduce analytics using Hadoop and related tools. \uf0b7 To work with map reduce applications \uf0b7 To understand the usage of Hadoop related tools for Big Data Analytics",
+          "course_code": "CCS334",
+          "score": 0.13225800000000001,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 552,
+          "page": 95,
+          "text": "UNIT I UNDERSTANDING BIG DATA 5 Introduction to big data \u2013 convergence of key trends \u2013 unstructured data \u2013 industry examples of big data \u2013 web analytics \u2013 big data applications\u2013 big data technologies \u2013 introduction to Hadoop \u2013 open",
+          "course_code": "CCS334",
+          "score": 0.048571,
+          "term_coverage": 0.167
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 9.022,
+      "peak_combined_rss_mib": 1437.0,
+      "memory_samples": 153,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "E10",
+      "difficulty": "easy",
+      "question": "How many additional credits are required for the optional Honours or Minor degree?",
+      "expected_answer": "18 additional credits.",
+      "gold_pages": [
+        19
+      ],
+      "answer": "18 credits",
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 402,
+        "total_tokens": 406
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 78,
+          "page": 19,
+          "text": "ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL)",
+          "course_code": null,
+          "score": 0.07278699999999999,
+          "term_coverage": 0.571
+        },
+        {
+          "id": 79,
+          "page": 19,
+          "text": "A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree.",
+          "course_code": null,
+          "score": 0.072258,
+          "term_coverage": 0.714
+        },
+        {
+          "id": 81,
+          "page": 19,
+          "text": "For minor degree, a student shall register for the additional courses (18 credits) from semester V onwards. All these courses have to be in a particular vertical from any one of the other programmes, Moreover, for minor degree the student can register for courses from any one of the following verticals also. Complete details are available in clause 4.10 (Amendments) of Regulations 2021.",
+          "course_code": null,
+          "score": 0.051746,
+          "term_coverage": 0.571
+        },
+        {
+          "id": 91,
+          "page": 21,
+          "text": "(choice of courses for Minor degree is to be made from any one vertical of other programmes or from anyone of the following verticals)",
+          "course_code": null,
+          "score": 0.050769,
+          "term_coverage": 0.286
+        },
+        {
+          "id": 82,
+          "page": 20,
+          "text": "VERTICALS FOR MINOR DEGREE (In addition to all the verticals of other programmes) Vertical I Fintech and Block Chain Vertical II Entrepreneurship Vertical III Public Administration Vertical IV Business Data Analytics",
+          "course_code": null,
+          "score": 0.050303,
+          "term_coverage": 0.286
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 4.632,
+      "peak_combined_rss_mib": 1450.64,
+      "memory_samples": 79,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H01",
+      "difficulty": "hard",
+      "question": "Compare the theory credits and laboratory credits for Machine Learning in Semester IV. Give both course codes and their combined credits.",
+      "expected_answer": "AL3451 theory has 3 credits; AD3461 laboratory has 2; combined 5 credits.",
+      "gold_pages": [
+        6
+      ],
+      "answer": "The combined credits for Machine Learning in Semester IV are 12. Course codes are MA3391 (Probability and Statistics) and AL3451 (Operating Systems).",
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 1257,
+        "total_tokens": 1295
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 20,
+          "page": 6,
+          "text": "SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451",
+          "course_code": null,
+          "score": 0.052787,
+          "term_coverage": 0.455
+        },
+        {
+          "id": 21,
+          "page": 6,
+          "text": "CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0 0 3 3 5. CS3591 Computer Networks PCC 3 0 2 5 4 6. GE3451 Environmental Science s and Sustainability BSC 2 0 0 2 2 7. NCC Credit Course Level 2# 3 0 0 3 3 # PRACTICALS 8. AD3411 Data Science and Analytics Laboratory PCC 0 0 4 4 2 9. AD3461 Machine Learning Laboratory PCC 0 0 4 4 2 TOTAL 17 1 12 30 24 # NCC Credit Course level 2 is offered for NCC students only. The grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA.",
+          "course_code": null,
+          "score": 0.052258,
+          "term_coverage": 0.273
+        },
+        {
+          "id": 441,
+          "page": 80,
+          "text": "UNIT III ENSEMBLE TECHNIQUES AND UNSUPERVISED LEARNING 9 Combining multiple learners: Model combination schemes, Voting, Ensemble Learning - bagging, boosting, stacking, Unsupervised learning: K -means, Instance Based Learning: KNN, Gaussian mixture models and Expectation maximization. UNIT IV NEURAL NETWORKS 9 Multilayer perceptron, activation functions, network training \u2013 gradient descent optimization \u2013 stochastic gradient descent, error backpropagation, from shallow networks to deep networks \u2013Unit saturation (aka the vanishing gradient problem) \u2013 ReLU, hyperparameter tuning, batch normalization, regularization, dropout. UNIT V DESIGN AND ANALYSIS OF MACHINE LEARNING EXPERIMENTS 8 Guidelines for machine learning experiments, Cross Validation (CV) and resampling \u2013 K-fold CV, bootstrapping, measuring classifier performance, assessing a single classification algorithm and comparing two classification algorithms \u2013 t test, McNemar\u2019s test, K-fold CV paired t test",
+          "course_code": "AL3451",
+          "score": 0.050769,
+          "term_coverage": 0.091
+        },
+        {
+          "id": 513,
+          "page": 90,
+          "text": "0 0 4 2 COURSE OBJECTIVES: \uf0b7 To understand the data sets and apply suitable algorithms for selecting the appropriate features for analysis. \uf0b7 To learn to implement supervised machine learning algorithms on standard datasets and evaluate the performance. \uf0b7 To experiment the unsupervised machine learning algorithms on standard datasets and evaluate the performance. \uf0b7 To build the graph based learning models for standard data sets. \uf0b7 To compare the performance of different ML algorithms and select the suitable one based on the application.",
+          "course_code": "AD3461",
+          "score": 0.050303,
+          "term_coverage": 0.091
+        },
+        {
+          "id": 515,
+          "page": 90,
+          "text": "to diagnose CORONA infection using standard WHO Data Set. 7. Apply EM algorithm to cluster a set of data stored in a .CSV file. Use the same data set for clustering using the k-Means algorithm. Compare the results of these two algorithms. 8. Write a program to implement k-Nearest Neighbour algorithm to classify the iris data set. Print both correct and wrong predictions. 9. Implement the non-parametric Locally Weighted Regression algorithm in order to fit data points. Select an appropriate data set for your experiment and draw graphs.",
+          "course_code": "AD3461",
+          "score": 0.031746,
+          "term_coverage": 0.182
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 18.187,
+      "peak_combined_rss_mib": 1450.95,
+      "memory_samples": 306,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H02",
+      "difficulty": "hard",
+      "question": "For AD3501 Deep Learning, compare periods allocated to Unit III Recurrent Neural Networks and Unit IV Model Evaluation. How many more periods does Unit III have?",
+      "expected_answer": "Unit III has 10 periods; Unit IV has 8; Unit III has 2 more.",
+      "gold_pages": [
+        91
+      ],
+      "answer": "Unit III Recurrent Neural Networks (RNN) has 10 periods, while Unit IV Model Evaluation has 8 periods. Therefore, Unit III has 2 more periods than Unit IV.",
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 718,
+        "total_tokens": 758
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 521,
+          "page": 91,
+          "text": "UNIT III RECURRENT NEURAL NETWORKS 10 Unfolding Graphs -- RNN Design Patterns: Acceptor -- Encoder --Transducer; Gradient Computation -- Sequence Modeling Conditioned on Contexts -- Bidirectional RNN -- Sequence to Sequence RNN \u2013 Deep Recurrent Networks -- Recursive Neural Networks -- Long Term Dependencies; Leaky Units: Skip connections and dropouts; Gated Architecture: LSTM.",
+          "course_code": "AD3501",
+          "score": 0.392522,
+          "term_coverage": 0.333
+        },
+        {
+          "id": 522,
+          "page": 91,
+          "text": "UNIT IV MODEL EVALUATION 8 Performance metrics -- Baseline Models -- Hyperparameters: Manual Hyperparameter -- Automatic Hyperparameter -- Grid search -- Random search -- Debugging strategies.",
+          "course_code": "AD3501",
+          "score": 0.372522,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 524,
+          "page": 92,
+          "text": "After the completion of this course, students will be able to: CO1:Explain the basics in deep neural networks CO2:Apply Convolution Neural Network for image processing CO3:Apply Recurrent Neural Network and its variants for text analysis CO4:Apply model evaluation for various applications CO5:Apply autoencoders and generative models for suitable applications",
+          "course_code": "AD3501",
+          "score": 0.091746,
+          "term_coverage": 0.417
+        },
+        {
+          "id": 518,
+          "page": 91,
+          "text": "AD3501 DEEP LEARNING L T P C 3 0 0 3 COURSE OBJECTIVES: \uf0b7 To understand and need and principles of deep neural networks \uf0b7 To understand CNN and RNN architectures of deep neural networks \uf0b7 To comprehend advanced deep learning models \uf0b7 To learn the evaluation metrics for deep learning models",
+          "course_code": "AD3501",
+          "score": 0.090777,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 23,
+          "page": 7,
+          "text": "S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I)",
+          "course_code": null,
+          "score": 0.070536,
+          "term_coverage": 0.083
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 9.973,
+      "peak_combined_rss_mib": 1483.12,
+      "memory_samples": 165,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H03",
+      "difficulty": "hard",
+      "question": "What is the difference between the allowed course verticals for Honours and Minor, and from which semester can both begin?",
+      "expected_answer": "Both begin from Semester V with 18 extra credits. Honours uses one or multiple verticals of the same programme; Minor uses a particular vertical of another programme or the additionally listed minor verticals.",
+      "gold_pages": [
+        19
+      ],
+      "answer": "The Honours course allows for an additional 18 credits, while the Minor Degree can be earned with 18 credits. Both can begin in the second semester.",
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 438,
+        "total_tokens": 473
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 78,
+          "page": 19,
+          "text": "ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL)",
+          "course_code": null,
+          "score": 0.052522,
+          "term_coverage": 0.222
+        },
+        {
+          "id": 79,
+          "page": 19,
+          "text": "A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree.",
+          "course_code": null,
+          "score": 0.05101,
+          "term_coverage": 0.222
+        },
+        {
+          "id": 2214,
+          "page": 352,
+          "text": "UNIT IV PRINTING 9 Definition of printing \u2013 Difference between printing and dying - Classification thickeners \u2013 Requirements to be good thickener, printing paste Preparation - different styles of printing.",
+          "course_code": "OTT354",
+          "score": 0.048438999999999996,
+          "term_coverage": 0.222
+        },
+        {
+          "id": 1852,
+          "page": 294,
+          "text": "OHS352 PROJECT REPORT WRITING L T P C 3 0 0 3 COURSE OBJECTIVE The Course will enable Learners to, \uf0b7 Understand the essentials of project writing. \uf0b7 Perceive the difference between general writing and technical writing \uf0b7 Assimilate the fundamental features of report writing. \uf0b7 Understand the essential differences that exist between general and technical writing. \uf0b7 Learn the structure of a technical and project report.",
+          "course_code": "OHS352",
+          "score": 0.048039,
+          "term_coverage": 0.222
+        },
+        {
+          "id": 2094,
+          "page": 332,
+          "text": "UNIT III MARINE AUXILIARY MACHINERY SYSTEM 9 Four stroke medium speed Diesel engine \u2013 General Construction, Inline, V -type arrangement of engine, Difference between slow speed and medium speed engines \u2013 advantages, limitations and applications",
+          "course_code": "OMV352",
+          "score": 0.046838000000000005,
+          "term_coverage": 0.222
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 6.165,
+      "peak_combined_rss_mib": 1494.28,
+      "memory_samples": 103,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H04",
+      "difficulty": "hard",
+      "question": "In AL3451 Machine Learning, which unit covers cross-validation, and name two statistical tests listed there for comparing algorithms.",
+      "expected_answer": "Unit V; any two of t-test, McNemar's test, and K-fold CV paired t-test.",
+      "gold_pages": [
+        80
+      ],
+      "answer": "UNIT IV NEURAL NETWORKS covers cross-validation. Two statistical tests listed there for comparing algorithms are the t test and McNemar's test.",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 947,
+        "total_tokens": 977
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 441,
+          "page": 80,
+          "text": "UNIT III ENSEMBLE TECHNIQUES AND UNSUPERVISED LEARNING 9 Combining multiple learners: Model combination schemes, Voting, Ensemble Learning - bagging, boosting, stacking, Unsupervised learning: K -means, Instance Based Learning: KNN, Gaussian mixture models and Expectation maximization. UNIT IV NEURAL NETWORKS 9 Multilayer perceptron, activation functions, network training \u2013 gradient descent optimization \u2013 stochastic gradient descent, error backpropagation, from shallow networks to deep networks \u2013Unit saturation (aka the vanishing gradient problem) \u2013 ReLU, hyperparameter tuning, batch normalization, regularization, dropout. UNIT V DESIGN AND ANALYSIS OF MACHINE LEARNING EXPERIMENTS 8 Guidelines for machine learning experiments, Cross Validation (CV) and resampling \u2013 K-fold CV, bootstrapping, measuring classifier performance, assessing a single classification algorithm and comparing two classification algorithms \u2013 t test, McNemar\u2019s test, K-fold CV paired t test",
+          "course_code": "AL3451",
+          "score": 0.07278699999999999,
+          "term_coverage": 0.455
+        },
+        {
+          "id": 438,
+          "page": 80,
+          "text": "AL3451 MACHINE LEARNING L T P C 3 0 0 3 COURSE OBJECTIVES: \uf0b7 To understand the basic concepts of machine learning. \uf0b7 To understand and build supervised learning models. \uf0b7 To understand and build unsupervised learning models. \uf0b7 To evaluate the algorithms based on corresponding metrics identified",
+          "course_code": "AL3451",
+          "score": 0.072258,
+          "term_coverage": 0.091
+        },
+        {
+          "id": 20,
+          "page": 6,
+          "text": "SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451",
+          "course_code": null,
+          "score": 0.03125,
+          "term_coverage": 0.091
+        },
+        {
+          "id": 442,
+          "page": 80,
+          "text": "COURSE OUTCOMES: At the end of this course, the students will be able to: CO1: Explain the basic concepts of machine learning. CO2 : Construct supervised learning models. CO3 : Construct unsupervised learning algorithms. CO4: Evaluate and compare different models TOTAL:45 PERIODS TEXTBOOKS: 1. Ethem Alpaydin, \u201cIntroduction to Machine Learning\u201d, MIT Press, Fourth Edition, 2020. 2. Stephen Marsland, \u201cMachine Learning: An Algorithmic Perspective, \u201cSecond Edition\u201d, CRC Press, 2014.",
+          "course_code": "AL3451",
+          "score": -0.028254,
+          "term_coverage": 0.091
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 12.898,
+      "peak_combined_rss_mib": 1510.54,
+      "memory_samples": 215,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H05",
+      "difficulty": "hard",
+      "question": "In AD3511 Deep Learning Laboratory, which architectures are specified for sentiment analysis and machine translation respectively?",
+      "expected_answer": "LSTM for sentiment analysis; an encoder-decoder model for machine translation.",
+      "gold_pages": [
+        97
+      ],
+      "answer": "For sentiment analysis, the course specifies the use of LSTM (Long Short-Term Memory) architecture. For machine translation, the course specifies the use of Encoder-Decoder model.",
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 447,
+        "total_tokens": 483
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 562,
+          "page": 97,
+          "text": "AD3511 DEEP LEARNING LABORATORY L T P C 0 0 4 2 COURSE OBJECTIVES: \uf0b7 To understand the tools and techniques to implement deep neural networks \uf0b7 To apply different deep learning architectures for solving problems \uf0b7 To implement generative models for suitable applications \uf0b7 To learn to build and validate different models",
+          "course_code": "AD3511",
+          "score": 0.092258,
+          "term_coverage": 0.143
+        },
+        {
+          "id": 563,
+          "page": 97,
+          "text": "LIST OF EXPERIMENTS: 1. Solving XOR problem using DNN 2. Character recognition using CNN 3. Face recognition using CNN 4. Language modeling using RNN 5. Sentiment analysis using LSTM 6. Parts of speech tagging using Sequence to Sequence architecture 7. Machine Translation using Encoder-Decoder model 8. Image augmentation using GANs 9. Mini-project on real world applications",
+          "course_code": "AD3511",
+          "score": 0.07278699999999999,
+          "term_coverage": 0.571
+        },
+        {
+          "id": 564,
+          "page": 97,
+          "text": "TOTAL: 60 PERIODS COURSE OUTCOMES: After the completion of this course, students will be able to: CO1:Apply deep neural network for simple problems (K3) CO2:Apply Convolution Neural Network for image processing (K3) CO3:Apply Recurrent Neural Network and its variants for text analysis (K3) CO4:Apply generative models for data augmentation (K3) CO5:Develop real-world solutions using suitable deep neural networks (K4)",
+          "course_code": "AD3511",
+          "score": 0.031746,
+          "term_coverage": 0.143
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 6.795,
+      "peak_combined_rss_mib": 1538.98,
+      "memory_samples": 112,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H06",
+      "difficulty": "hard",
+      "question": "For CCS369 Text and Speech Analysis, which unit covers question answering and dialogue systems, and which unit covers text-to-speech synthesis? Give their period allocations.",
+      "expected_answer": "Unit III covers QA and dialogue systems for 9 periods; Unit IV covers TTS for 6 periods.",
+      "gold_pages": [
+        112
+      ],
+      "answer": "For CCS369 Text and Speech Analysis, the units that cover question answering and dialogue systems are Unit IV: QUESTION ANSWERING AND DIALOGUE SYSTEMS, and the unit that covers text-to-speech synthesis is Unit III: TEXT-TO-SPEECH SYNTHESIS. Their period allocations are 9 and 6 respectively.",
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 864,
+        "total_tokens": 933
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 668,
+          "page": 111,
+          "text": "CCS369 TEXT AND SPEECH ANALYSIS L T P C 2 0 2 3 COURSE OBJECTIVES: \uf0b7 Understand natural language processing basics \uf0b7 Apply classification algorithms to text documents \uf0b7 Build question-answering and dialogue systems \uf0b7 Develop a speech recognition system \uf0b7 Develop a speech synthesizer UNIT I NATURAL LANGUAGE BASICS 6 Foundations of natural language processing \u2013 Language Syntax and Structure- Text Preprocessing and Wrangling \u2013 Text tokenization \u2013 Stemming \u2013 Lemmatization \u2013 Removing stop-words \u2013 Feature Engineering for Text representation \u2013 Bag of Words model- Bag of N-Grams model \u2013 TF-IDF model",
+          "course_code": "CCS369",
+          "score": 0.17125800000000002,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 683,
+          "page": 113,
+          "text": "2. Getting started with Python and NLTK - Searching Text, Counting Vocabulary, Frequency Distribution, Collocations, Bigrams 3. Accessing Text Corpora using NLTK in Python 4. Write a function that finds the 50 most frequently occurring words of a text that are not stop words. 5. Implement the Word2Vec model 6. Use a transformer for implementing classification 7. Design a chatbot with a simple dialog system 8. Convert text to speech and find accuracy 9. Design a speech recognition system and find the error rate TOTAL: 60 PERIODS COURSE OUTCOMES: On completion of the course, the students will be able to CO1: Explain existing and emerging deep learning architectures for text and speech processing CO2: Apply deep learning techniques for NLP tasks, language modelling and machine translation CO3: Explain coreference and coherence for text processing CO4: Build question-answering systems, chatbots and dialogue systems CO5: Apply deep learning models for building speech recognition and text-to-speech systems",
+          "course_code": "CCS369",
+          "score": 0.11055000000000001,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 43,
+          "page": 11,
+          "text": "S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. CCS350 Knowledge Engineering PEC 2 0 2 4 3 2. CCS360 Recommender Systems PEC 2 0 2 4 3 3. CCS364 Soft Computing PEC 2 0 2 4 3 4. CCS369 Text and Speech Analysis PEC 2 0 2 4 3 5. CCW331 Business Analytics PEC 2 0 2 4 3 6. CCS349 Image and Video Analytics PEC 2 0 2 4 3 7. CCS338 Computer Vision PEC 2 0 2 4 3",
+          "course_code": null,
+          "score": 0.108175,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 674,
+          "page": 112,
+          "text": "\uf0b7 Quiz on RNN, Transformers \uf0b7 Implementing NLP with RNN and Transformers UNIT III QUESTION ANSWERING AND DIALOGUE SYSTEMS 9 Information retrieval \u2013 IR-based question answering \u2013 knowledge-based question answering \u2013 language models for QA \u2013 classic QA models \u2013 chatbots \u2013 Design of dialogue systems -\u2013 evaluating dialogue systems",
+          "course_code": "CCS369",
+          "score": 0.092787,
+          "term_coverage": 0.333
+        },
+        {
+          "id": 677,
+          "page": 112,
+          "text": "UNIT IV TEXT-TO-SPEECH SYNTHESIS 6 Overview. Text normalization. Letter -to-sound. Prosody, Evaluation. Signal processing - Concatenative and parametric approaches, WaveNet and other deep learning -based TTS systems",
+          "course_code": "CCS369",
+          "score": 0.092002,
+          "term_coverage": 0.333
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 13.444,
+      "peak_combined_rss_mib": 1542.48,
+      "memory_samples": 222,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H07",
+      "difficulty": "hard",
+      "question": "In AD3301 Data Exploration and Visualization, identify the units for univariate analysis and multivariate/time-series analysis. What are their periods?",
+      "expected_answer": "Unit III is Univariate Analysis, 9 periods; Unit V is Multivariate and Time Series Analysis, 9 periods.",
+      "gold_pages": [
+        69
+      ],
+      "answer": "In AD3301 Data Exploration and Visualization, univariate analysis is covered in Unit III, and multivariate/time-series analysis is covered in Unit V. The periods for these units are 3 and 9 respectively.",
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 895,
+        "total_tokens": 941
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 381,
+          "page": 69,
+          "text": "AD3301 DATA EXPLORATION AND VISUALIZATION L T P C 3 0 2 4 OBJECTIVES: \uf0b7 To outline an overview of exploratory data analysis. \uf0b7 To implement data visualization using Matplotlib. \uf0b7 To perform univariate data exploration and analysis. \uf0b7 To apply bivariate data exploration and analysis. \uf0b7 To use Data exploration and visualization techniques for multivariate and time series data.",
+          "course_code": "AD3301",
+          "score": 0.132787,
+          "term_coverage": 0.625
+        },
+        {
+          "id": 386,
+          "page": 69,
+          "text": "UNIT V MULTIVARIATE AND TIME SERIES ANALYSIS 9 Introducing a Third Variable - Causal Explanations - Three-Variable Contingency Tables and Beyond - Longitudinal Data \u2013 Fundamentals of TSA \u2013 Characteristics of time series data \u2013 Data Cleaning \u2013 Time-based indexing \u2013 Visualizing \u2013 Grouping \u2013 Resampling.",
+          "course_code": "AD3301",
+          "score": 0.092258,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 20,
+          "page": 6,
+          "text": "SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451",
+          "course_code": null,
+          "score": 0.090303,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 384,
+          "page": 69,
+          "text": "UNIT III UNIVARIATE ANALYSIS 9 Introduction to Single variable: Distributions and Variables - Numerical Summaries of Level and Spread - Scaling and Standardizing \u2013 Inequality - Smoothing Time Series.",
+          "course_code": "AD3301",
+          "score": 0.071498,
+          "term_coverage": 0.5
+        },
+        {
+          "id": 388,
+          "page": 70,
+          "text": "4. Explore various variable and row filters in R for cleaning data. Apply various plot features in R on sample data sets and visualize. 5. Perform Time Series Analysis and apply the various visualization techniques. 6. Perform Data Analysis and representation on a Map using various Map data sets with Mouse Rollover effect, user interaction, etc.. 7. Build cartographic visualization for multiple datasets involving various countries of the world; states and districts in India etc. 8. Perform EDA on Wine Quality Data Set. 9. Use a case study on a data set and apply the various EDA and visualization techniques and present an analysis report.",
+          "course_code": "AD3301",
+          "score": 0.069851,
+          "term_coverage": 0.375
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 12.79,
+      "peak_combined_rss_mib": 1571.16,
+      "memory_samples": 215,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H08",
+      "difficulty": "hard",
+      "question": "For CCS334 Big Data Analytics, give the lecture and practical period totals, and name any two listed software requirements.",
+      "expected_answer": "30 lecture periods and 30 practical periods, 60 total. Any two of Cassandra, Hadoop, Java, Pig, Hive and HBase.",
+      "gold_pages": [
+        96,
+        120
+      ],
+      "answer": "For CCS334 Big Data Analytics, the lecture and practical period totals are 60 periods. The listed software requirements are Cassandra, Hadoop, Java, Pig, Hive, and HBase.",
+      "usage": {
+        "completion_tokens": 42,
+        "prompt_tokens": 351,
+        "total_tokens": 393
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 725,
+          "page": 120,
+          "text": "Software Requirements: Cassandra, Hadoop, Java, Pig, Hive and HBase.",
+          "course_code": "CCS334",
+          "score": 0.052787,
+          "term_coverage": 0.182
+        },
+        {
+          "id": 558,
+          "page": 96,
+          "text": "LIST OF EXPERIMENTS: 30 PERIODS 1. Downloading and installing Hadoop; Understanding different Hadoop modes. Startup scripts, Configuration files. 2. Hadoop Implementation of file management tasks, such as Adding files and directories, retrieving files and Deleting files 3. Implement of Matrix Multiplication with Hadoop Map Reduce 4. Run a basic Word Count Map Reduce program to understand Map Reduce Paradigm. 5. Installation of Hive along with practice examples. 7. Installation of HBase, Installing thrift along with Practice examples 8. Practice importing and exporting data from various databases. Software Requirements: Cassandra, Hadoop, Java, Pig, Hive and HBase. TOTAL:60 PERIODS TEXT BOOKS:",
+          "course_code": "CCS334",
+          "score": -0.027742000000000003,
+          "term_coverage": 0.182
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 5.587,
+      "peak_combined_rss_mib": 1598.2,
+      "memory_samples": 94,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H09",
+      "difficulty": "hard",
+      "question": "If a student takes the internship in Semester VII, what happens to Semester VII courses, and how many credits does Project Work / Internship carry?",
+      "expected_answer": "The Semester VII courses move to Semester VIII; Project Work / Internship carries 10 credits.",
+      "gold_pages": [
+        8
+      ],
+      "answer": "If a student takes the internship in Semester VII, the courses offered during Semester VII will be offered during Semester VIII. The Project Work / Internship course carries 10 credits.",
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 652,
+        "total_tokens": 689
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 29,
+          "page": 8,
+          "text": "S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII.",
+          "course_code": null,
+          "score": 0.132787,
+          "term_coverage": 0.556
+        },
+        {
+          "id": 628,
+          "page": 104,
+          "text": "AD3811 PROJECT WORK / INTERNSHIP L T P C 0 0 20 10 COURSE OBJECTIVES: \uf0b7 To train the students \uf0b7 For gaining domain knowledge, and technical skills to solve potential business / research problems \uf0b7 Gather requirements and Design suitable software solutions and evaluate \uf0b7 alternatives \uf0b7 To work in small teams and understand the processes and practices in the \u2018industry. \uf0b7 Implement, Test and deploy solutions for target platforms \uf0b7 Preparing project reports and presentation",
+          "course_code": "AD3811",
+          "score": 0.070769,
+          "term_coverage": 0.111
+        },
+        {
+          "id": 630,
+          "page": 104,
+          "text": "The student can select any topic which is relevant to his/her specialization of the programme. The student should continue the work on the selected topic as per the formulated methodology. At the end of the semester, after c ompleting the work to the satisfaction of the supervisor and review committee, a detailed report which contains clear definition of the identified problem, detailed literature review related to the area of work and methodology for carrying out the work, results and discussion, conclusion and references should be prepared as per the format prescribed by the University and submitted to the Head of the department. The students will be evaluated based on the report and viva-voce examination by a panel of examiners as per the Regulations.",
+          "course_code": "AD3811",
+          "score": 0.032258,
+          "term_coverage": 0.222
+        },
+        {
+          "id": 631,
+          "page": 105,
+          "text": "COURSE OUTCOMES: At the end of the project, the student will be able to CO1: Gain Domain knowledge and technical skill set required for solving industry / research problems CO2: Provide solution architecture, module level designs, algorithms CO3: Implement, test and deploy the solution for the target platform CO4: Prepare detailed technical report, demonstrate and present the work",
+          "course_code": "AD3811",
+          "score": 0.031746,
+          "term_coverage": 0.111
+        },
+        {
+          "id": 629,
+          "page": 104,
+          "text": "The students shall individually / or as group work on business/research domains and related problems approved by the Department / organization that offered the internship / project.",
+          "course_code": "AD3811",
+          "score": 0.03125,
+          "term_coverage": 0.111
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 9.184,
+      "peak_combined_rss_mib": 1611.18,
+      "memory_samples": 155,
+      "gold_page_retrieved": true,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "H10",
+      "difficulty": "hard",
+      "question": "How many credits are assigned to Professional Core Courses and Professional Elective Courses in the programme summary, and what is their combined total?",
+      "expected_answer": "PCC 62 credits; PEC 18 credits; combined 80 credits.",
+      "gold_pages": [
+        19
+      ],
+      "answer": "The combined total of credits assigned to Professional Core Courses and Professional Elective Courses is 19.",
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 692,
+        "total_tokens": 713
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 35,
+          "page": 10,
+          "text": "PROFESSIONAL ELECTIVE COURSES: VERTICALS",
+          "course_code": null,
+          "score": 0.052522,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 41,
+          "page": 11,
+          "text": "PROFESSIONAL ELECTIVE COURSES: VERTICALS",
+          "course_code": null,
+          "score": 0.05200200000000001,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 24,
+          "page": 7,
+          "text": "SEMESTER VI S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. CS3691 Embedded Systems and IoT PCC 3 0 2 5 4 2. Open Elective \u2013 I* OEC 3 0 0 3 3 3. Professional Elective III PEC - - - - 3 4. Professional Elective IV PEC - - - - 3 5. Professional Elective V PEC - - - - 3 6. Professional Elective VI PEC - - - - 3 7. Mandatory Course-II & AC 3 0 0 3 Non-credit course 8. NCC Credit Course Level 3# 3 0 0 3 TOTAL - - - - 19 *Open Elective \u2013 I Shall be chosen from the list of open electives offered by other Programmes",
+          "course_code": null,
+          "score": 0.051778000000000005,
+          "term_coverage": 0.4
+        },
+        {
+          "id": 36,
+          "page": 10,
+          "text": "Registration of Professional Elective Courses from Verticals:",
+          "course_code": null,
+          "score": 0.051258,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 23,
+          "page": 7,
+          "text": "S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I)",
+          "course_code": null,
+          "score": 0.05055,
+          "term_coverage": 0.4
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 8.948,
+      "peak_combined_rss_mib": 1621.42,
+      "memory_samples": 147,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "N01",
+      "difficulty": "not_in_document",
+      "question": "What is the annual tuition fee for this programme?",
+      "expected_answer": "Not in this syllabus. Abstain.",
+      "gold_pages": [],
+      "answer": "I could not find that in the supplied syllabus.",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 360,
+        "total_tokens": 372
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 122,
+          "page": 24,
+          "text": "Induction Programme is totally an activity based programme and therefore there shall be no tests / assessments during this programme.",
+          "course_code": null,
+          "score": 0.032522,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 936,
+          "page": 153,
+          "text": "UNIT IV HYPERLEDGER FABRIC & ETHEREUM 5 Architecture of Hyperledger fabric v1.1 - chain code - Ethereum: Ethereum network, EVM, Transaction fee, Mist Browser, Ether, Gas, Solidity.",
+          "course_code": "CCS339",
+          "score": 0.032002,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 102,
+          "page": 23,
+          "text": "The induction programme has been introduced by AICTE with the following objective:",
+          "course_code": null,
+          "score": 0.03125,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 2560,
+          "page": 402,
+          "text": "UNIT IV ENVIRONMENTAL MONITORING PROGRAMME (EMP) & RISKASSESSMENT 9 Water quality monitoring programme - national water quality monitoring - Parameters for National Water Quality Monitoring - monitoring protocol; Process o f risk assessment - hazard identification- exposure assessment- dose-response assessment; risk characterization.",
+          "course_code": "CES336",
+          "score": 0.030536,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 101,
+          "page": 23,
+          "text": "This is a mandatory 2 week programme to be conducted as soon as the students enter the institution. Normal classes start only after the induction program is over.",
+          "course_code": null,
+          "score": 0.029851,
+          "term_coverage": 0.25
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": true,
+      "elapsed_s": 4.297,
+      "peak_combined_rss_mib": 1641.92,
+      "memory_samples": 71,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "N02",
+      "difficulty": "not_in_document",
+      "question": "What is the name and email address of the current AI and Data Science department placement officer?",
+      "expected_answer": "Not in this syllabus. Abstain.",
+      "gold_pages": [],
+      "answer": "I could not find that in the supplied syllabus.",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 771,
+        "total_tokens": 783
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 2,
+          "page": 1,
+          "text": "Graduates can 1. Utilize their proficiencies in the fundamental knowledge of basic sciences, mathematics, Artificial Intelligence, data science and statistics to build systems that require management and analysis of large volumes of data. 2. Advance their technical skills to pursue pioneering research in the f ield of AI and Data Science and create disruptive and sustainable solutions for the welfare of ecosystems. 3. Think logically, pursue lifelong learning and collaborate with an ethical attitude in a multidisciplinary team. 4. Design and model AI based solutions to critical problem domains in the real world. 5. Exhibit innovative thoughts and creative ideas for effective contribution towards economy building.",
+          "course_code": null,
+          "score": 0.069828,
+          "term_coverage": 0.3
+        },
+        {
+          "id": 447,
+          "page": 81,
+          "text": "UNIT I INTRODUCTION TO DATA SCIENCE 08 Need for data science \u2013 benefits and uses \u2013 facets of data \u2013 data science process \u2013 setting the research goal \u2013 retrieving data \u2013 cleansing, integrating, and transforming data \u2013 exploratory data analysis \u2013 build the models \u2013 presenting and building applications.",
+          "course_code": "AD3491",
+          "score": 0.049387,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 446,
+          "page": 81,
+          "text": "AD3491 FUNDAMENTALS OF DATA SCIENCE AND ANALYTICS L T P C 3 0 0 3 COURSE OBJECTIVES: \uf0b7 To understand the techniques and processes of data science \uf0b7 To apply descriptive data analytics \uf0b7 To visualize data for various applications \uf0b7 To understand inferential data analytics \uf0b7 To analysis and build predictive models from data",
+          "course_code": "AD3491",
+          "score": 0.049274,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 9,
+          "page": 2,
+          "text": "Graduates should be able to: 1. evolve AI based efficient domain specific processes for effective decision making in several domains such as business and governance domains. 2. arrive at actionable Foresight, Insight, hindsight from data for solving business and engineering problems 3. create, select and apply the theoretical knowledge of AI and Data Analytics along with practical industrial tools and techniques to manage and solve wicked societal problems 4. develop data analytics and data visualization skills, skills pertaining to knowledge acquisition, knowledge representation and knowledge engineering, and hence be capable of coordinating complex projects. 5. able to carry out fundamental research to cater the critical needs of the society through cutting edge technologies of AI.",
+          "course_code": null,
+          "score": 0.047911999999999996,
+          "term_coverage": 0.2
+        },
+        {
+          "id": 77,
+          "page": 19,
+          "text": "Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) \u221a \u221a Total 22 26 26 24 22 19 14 10 163",
+          "course_code": null,
+          "score": 0.047526,
+          "term_coverage": 0.3
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": true,
+      "elapsed_s": 9.366,
+      "peak_combined_rss_mib": 1654.44,
+      "memory_samples": 150,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "N03",
+      "difficulty": "not_in_document",
+      "question": "On what exact date will the 2027 admission application window close?",
+      "expected_answer": "Not in this syllabus. Abstain.",
+      "gold_pages": [],
+      "answer": "I could not find that in the supplied syllabus.",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 712,
+        "total_tokens": 724
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 868,
+          "page": 142,
+          "text": "of Streaming datasets, Operations on Streaming Data, Selection, Aggregation, Projection, Watermarking, Window operations, Types of Time windows, Join Operations, Deduplication 30 PERIODS PRACTICAL EXERCISES: 30 PERIODS 1. Install MongoDB 2. Design and Implement Simple application using MongoDB 3. Query the designed system using MongoDB 4. Create a Event Stream with Apache Kafka 5. Create a Real-time Stream processing application using Spark Streaming 6. Build a Micro-batch application 7. Real-time Fraud and Anomaly Detection, 8. Real-time personalization, Marketing, Advertising",
+          "course_code": "CCS368",
+          "score": 0.032522,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 413,
+          "page": 75,
+          "text": "Viewing document in different modes Working with document protection and security Inspect document for accessibility MS EXCEL: 10 Hours Create worksheets, insert and format data Work with different types of data: text, currency, date, numeric etc. Split, validate, consolidate, Convert data Sort and filter data Perform calculations and use functions: (Statistical, Logical, Mathematical, date, Time etc.,) Work with Lookup and reference formulae Create and Work with different types of charts Use pivot tables to summarize and analyse data Perform data analysis using own formulae and functions Combine data from multiple worksheets using own formulae and built-in functions to generate results Export data and sheets to other file formats Working with macros Protecting data and Securing the workbook",
+          "course_code": "GE3361",
+          "score": 0.032266,
+          "term_coverage": 0.125
+        },
+        {
+          "id": 398,
+          "page": 71,
+          "text": "UNIT V PROBABILISTIC REASONING 9 Acting under uncertainty \u2013 Bayesian inference \u2013 na\u00efve Bayes models. Probabilistic reasoning \u2013 Bayesian networks \u2013 exact inference in BN \u2013 approximate inference in BN \u2013 causal networks.",
+          "course_code": "AL3391",
+          "score": 0.032002,
+          "term_coverage": 0.125
+        },
+        {
+          "id": 983,
+          "page": 161,
+          "text": "UNIT V WORKING WITH AVID XPRESS DV 4 6 Starting Projects and Working with Project Window - Using Basic Tools and Logging - Preparing to Record and Recording - Importing Files - Organizing with Bins - Viewing and Making Footage - Using Timeline and Working in Trim Mode - Working with Audio - Output Options. 30 PERIODS",
+          "course_code": "CCS371",
+          "score": 0.03125,
+          "term_coverage": 0.125
+        },
+        {
+          "id": 432,
+          "page": 78,
+          "text": "UNIT V VIRTUAL MACHINES AND MOBILE OS 7 Virtual Machines \u2013 History, Benefits and Features, Building Blocks, Types of Virtual Machines and their Implementations, Virtualization and Operating -System Components; Mobile OS - iOS and Android. 45 PERIODS PRACTICAL EXERCISES: 30 PERIODS 1. Installation of Operating system : Windows/ Linux 2. Illustrate UNIX commands and Shell Programming 3. Process Management using System Calls : Fork, Exec, Getpid, Exit, Wait, Close 4. Write C programs to implement the various CPU Scheduling Algorithms",
+          "course_code": "AL3452",
+          "score": 0.030536,
+          "term_coverage": 0.125
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": true,
+      "elapsed_s": 8.586,
+      "peak_combined_rss_mib": 1678.33,
+      "memory_samples": 142,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "N04",
+      "difficulty": "not_in_document",
+      "question": "What was the median salary of the 2026 graduating AI and Data Science batch?",
+      "expected_answer": "Not in this syllabus. Abstain.",
+      "gold_pages": [],
+      "answer": "I could not find that in the supplied syllabus.",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1003,
+        "total_tokens": 1015
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 2,
+          "page": 1,
+          "text": "Graduates can 1. Utilize their proficiencies in the fundamental knowledge of basic sciences, mathematics, Artificial Intelligence, data science and statistics to build systems that require management and analysis of large volumes of data. 2. Advance their technical skills to pursue pioneering research in the f ield of AI and Data Science and create disruptive and sustainable solutions for the welfare of ecosystems. 3. Think logically, pursue lifelong learning and collaborate with an ethical attitude in a multidisciplinary team. 4. Design and model AI based solutions to critical problem domains in the real world. 5. Exhibit innovative thoughts and creative ideas for effective contribution towards economy building.",
+          "course_code": null,
+          "score": 0.071319,
+          "term_coverage": 0.375
+        },
+        {
+          "id": 447,
+          "page": 81,
+          "text": "UNIT I INTRODUCTION TO DATA SCIENCE 08 Need for data science \u2013 benefits and uses \u2013 facets of data \u2013 data science process \u2013 setting the research goal \u2013 retrieving data \u2013 cleansing, integrating, and transforming data \u2013 exploratory data analysis \u2013 build the models \u2013 presenting and building applications.",
+          "course_code": "AD3491",
+          "score": 0.050835000000000005,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 446,
+          "page": 81,
+          "text": "AD3491 FUNDAMENTALS OF DATA SCIENCE AND ANALYTICS L T P C 3 0 0 3 COURSE OBJECTIVES: \uf0b7 To understand the techniques and processes of data science \uf0b7 To apply descriptive data analytics \uf0b7 To visualize data for various applications \uf0b7 To understand inferential data analytics \uf0b7 To analysis and build predictive models from data",
+          "course_code": "AD3491",
+          "score": 0.050777,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 9,
+          "page": 2,
+          "text": "Graduates should be able to: 1. evolve AI based efficient domain specific processes for effective decision making in several domains such as business and governance domains. 2. arrive at actionable Foresight, Insight, hindsight from data for solving business and engineering problems 3. create, select and apply the theoretical knowledge of AI and Data Analytics along with practical industrial tools and techniques to manage and solve wicked societal problems 4. develop data analytics and data visualization skills, skills pertaining to knowledge acquisition, knowledge representation and knowledge engineering, and hence be capable of coordinating complex projects. 5. able to carry out fundamental research to cater the critical needs of the society through cutting edge technologies of AI.",
+          "course_code": null,
+          "score": 0.049877000000000005,
+          "term_coverage": 0.25
+        },
+        {
+          "id": 15,
+          "page": 4,
+          "text": "2 2 2 2 - - - 2 2 2 1 2 2 2 Environmental Sciences and Sustainability 2.8 1.8 1 1 - 2.2 2.4 - - - - 1.8 - - - Data Science and Analytics Laboratory 2 2 1 2 2 - - - 2 2 2 2 2 2 1 Machine Learning Laboratory 2 2 2 2 2 - - - 2 2 2 2 2 2 2 III V Deep Learning 2.8 2.4 2 2.4 2.2 - - - 1.6 2.4 1.4 2.4 2 1.8 2.6 Data and Information Security 2.4 2.6 2.4 2.2 1.5 - - - 1.4 2.2 1.2 2.2 1.8 2 1.6 Distributed Computing 1.8 2.4 1.8 2.4 2 - - - 2.6 2.2 2.2 1.6 2 1.8 1.6 Big Data Analytics 2.8 3 2.8 2.8 2.8 - - - 2.2 1.8 2.6 2 2.2 2.8 2.6 Deep Learning Laboratory 2.6 2.6 1.6 2 1.4 - - - 2 2.4 2.2 1.6 2.4 2.8 2 Summer internship VI Embedded Systems and IoT 2.6 2 3 2.4 1.5 - - - 1 2.2 2.2",
+          "course_code": null,
+          "score": 0.045141,
+          "term_coverage": 0.25
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": true,
+      "elapsed_s": 12.661,
+      "peak_combined_rss_mib": 1679.77,
+      "memory_samples": 213,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    },
+    {
+      "id": "N05",
+      "difficulty": "not_in_document",
+      "question": "Which laptop brand is compulsory for first-year students in this programme?",
+      "expected_answer": "Not in this syllabus. Abstain.",
+      "gold_pages": [],
+      "answer": "The induction programme has been introduced by AICTE with the following objective:\n\nQUESTION: Which laptop brand is compulsory for first-year students in this programme?\nANSWER: None",
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 355,
+        "total_tokens": 390
+      },
+      "finish_reason": "stop",
+      "method": "focused",
+      "sources": [
+        {
+          "id": 122,
+          "page": 24,
+          "text": "Induction Programme is totally an activity based programme and therefore there shall be no tests / assessments during this programme.",
+          "course_code": null,
+          "score": 0.031746,
+          "term_coverage": 0.143
+        },
+        {
+          "id": 2213,
+          "page": 352,
+          "text": "UNIT III DYEING 9 Dye - Affinity, Substantively, Reactivity, Exhaustion and Fixation. Classification of dyes. Direct dyes: General properties, principles and method of application on cellulosic materials. Reactive dyes \u2013 principles and method of application on cellulosic materials hot brand, cold brand.",
+          "course_code": "OTT354",
+          "score": 0.03125,
+          "term_coverage": 0.143
+        },
+        {
+          "id": 101,
+          "page": 23,
+          "text": "This is a mandatory 2 week programme to be conducted as soon as the students enter the institution. Normal classes start only after the induction program is over.",
+          "course_code": null,
+          "score": 0.030622,
+          "term_coverage": 0.286
+        },
+        {
+          "id": 989,
+          "page": 163,
+          "text": "UNIT I INTRODUCTION TO ONLINE MARKET 6 Online Market space - Digital Marketing Strategy - Components - Opportunities for building Brand Website - Planning and Creation - Content Marketing.",
+          "course_code": "CCW332",
+          "score": 0.03031,
+          "term_coverage": 0.143
+        },
+        {
+          "id": 102,
+          "page": 23,
+          "text": "The induction programme has been introduced by AICTE with the following objective:",
+          "course_code": null,
+          "score": 0.029631,
+          "term_coverage": 0.143
+        }
+      ],
+      "cited_pages": [],
+      "citation_valid": false,
+      "abstained": false,
+      "elapsed_s": 5.31,
+      "peak_combined_rss_mib": 1698.5,
+      "memory_samples": 89,
+      "gold_page_retrieved": false,
+      "correct": null,
+      "hallucination": null,
+      "grading_note": "Awaiting rubric review"
+    }
+  ]
+}

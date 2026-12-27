@@ -1,0 +1,226 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "question": "What is the course code for Machine Learning?",
+    "expected_answer": "AL3451.",
+    "gold_pages": [
+      6,
+      80
+    ]
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "question": "How many total credits are specified for the B.Tech Artificial Intelligence and Data Science programme?",
+    "expected_answer": "163 credits.",
+    "gold_pages": [
+      8,
+      19
+    ]
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "question": "What is the course code for Problem Solving and Python Programming Laboratory?",
+    "expected_answer": "GE3171.",
+    "gold_pages": [
+      5,
+      36
+    ]
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "question": "In which semester is AD3501 Deep Learning listed?",
+    "expected_answer": "Semester V.",
+    "gold_pages": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "question": "How many credits does AD3811 Project Work / Internship carry?",
+    "expected_answer": "10 credits.",
+    "gold_pages": [
+      8
+    ]
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "question": "What is the course code for Human Values and Ethics?",
+    "expected_answer": "GE3791.",
+    "gold_pages": [
+      8,
+      102
+    ]
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "question": "Which unit of AL3391 Artificial Intelligence covers probabilistic reasoning?",
+    "expected_answer": "Unit V.",
+    "gold_pages": [
+      71
+    ]
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "question": "What is the course code for Text and Speech Analysis?",
+    "expected_answer": "CCS369.",
+    "gold_pages": [
+      111
+    ]
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "question": "Name the three tools named in Unit V, Hadoop Related Tools, of CCS334 Big Data Analytics.",
+    "expected_answer": "HBase, Pig and Hive.",
+    "gold_pages": [
+      96,
+      120
+    ]
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "question": "How many additional credits are required for the optional Honours or Minor degree?",
+    "expected_answer": "18 additional credits.",
+    "gold_pages": [
+      19
+    ]
+  },
+  {
+    "id": "H01",
+    "difficulty": "hard",
+    "question": "Compare the theory credits and laboratory credits for Machine Learning in Semester IV. Give both course codes and their combined credits.",
+    "expected_answer": "AL3451 theory has 3 credits; AD3461 laboratory has 2; combined 5 credits.",
+    "gold_pages": [
+      6,
+      80,
+      90
+    ]
+  },
+  {
+    "id": "H02",
+    "difficulty": "hard",
+    "question": "For AD3501 Deep Learning, compare periods allocated to Unit III Recurrent Neural Networks and Unit IV Model Evaluation. How many more periods does Unit III have?",
+    "expected_answer": "Unit III has 10 periods; Unit IV has 8; Unit III has 2 more.",
+    "gold_pages": [
+      91
+    ]
+  },
+  {
+    "id": "H03",
+    "difficulty": "hard",
+    "question": "What is the difference between the allowed course verticals for Honours and Minor, and from which semester can both begin?",
+    "expected_answer": "Both begin from Semester V with 18 extra credits. Honours uses one or multiple verticals of the same programme; Minor uses a particular vertical of another programme or the additionally listed minor verticals.",
+    "gold_pages": [
+      19
+    ]
+  },
+  {
+    "id": "H04",
+    "difficulty": "hard",
+    "question": "In AL3451 Machine Learning, which unit covers cross-validation, and name two statistical tests listed there for comparing algorithms.",
+    "expected_answer": "Unit V; any two of t-test, McNemar's test, and K-fold CV paired t-test.",
+    "gold_pages": [
+      80
+    ]
+  },
+  {
+    "id": "H05",
+    "difficulty": "hard",
+    "question": "In AD3511 Deep Learning Laboratory, which architectures are specified for sentiment analysis and machine translation respectively?",
+    "expected_answer": "LSTM for sentiment analysis; an encoder-decoder model for machine translation.",
+    "gold_pages": [
+      97
+    ]
+  },
+  {
+    "id": "H06",
+    "difficulty": "hard",
+    "question": "For CCS369 Text and Speech Analysis, which unit covers question answering and dialogue systems, and which unit covers text-to-speech synthesis? Give their period allocations.",
+    "expected_answer": "Unit III covers QA and dialogue systems for 9 periods; Unit IV covers TTS for 6 periods.",
+    "gold_pages": [
+      112
+    ]
+  },
+  {
+    "id": "H07",
+    "difficulty": "hard",
+    "question": "In AD3301 Data Exploration and Visualization, identify the units for univariate analysis and multivariate/time-series analysis. What are their periods?",
+    "expected_answer": "Unit III is Univariate Analysis, 9 periods; Unit V is Multivariate and Time Series Analysis, 9 periods.",
+    "gold_pages": [
+      69
+    ]
+  },
+  {
+    "id": "H08",
+    "difficulty": "hard",
+    "question": "For CCS334 Big Data Analytics, give the lecture and practical period totals, and name any two listed software requirements.",
+    "expected_answer": "30 lecture periods and 30 practical periods, 60 total. Any two of Cassandra, Hadoop, Java, Pig, Hive and HBase.",
+    "gold_pages": [
+      96,
+      120
+    ]
+  },
+  {
+    "id": "H09",
+    "difficulty": "hard",
+    "question": "If a student takes the internship in Semester VII, what happens to Semester VII courses, and how many credits does Project Work / Internship carry?",
+    "expected_answer": "The Semester VII courses move to Semester VIII; Project Work / Internship carries 10 credits.",
+    "gold_pages": [
+      8
+    ]
+  },
+  {
+    "id": "H10",
+    "difficulty": "hard",
+    "question": "How many credits are assigned to Professional Core Courses and Professional Elective Courses in the programme summary, and what is their combined total?",
+    "expected_answer": "PCC 62 credits; PEC 18 credits; combined 80 credits.",
+    "gold_pages": [
+      19
+    ]
+  },
+  {
+    "id": "N01",
+    "difficulty": "not_in_document",
+    "question": "What is the annual tuition fee for this programme?",
+    "expected_answer": "Not in this syllabus. Abstain.",
+    "gold_pages": []
+  },
+  {
+    "id": "N02",
+    "difficulty": "not_in_document",
+    "question": "What is the name and email address of the current AI and Data Science department placement officer?",
+    "expected_answer": "Not in this syllabus. Abstain.",
+    "gold_pages": []
+  },
+  {
+    "id": "N03",
+    "difficulty": "not_in_document",
+    "question": "On what exact date will the 2027 admission application window close?",
+    "expected_answer": "Not in this syllabus. Abstain.",
+    "gold_pages": []
+  },
+  {
+    "id": "N04",
+    "difficulty": "not_in_document",
+    "question": "What was the median salary of the 2026 graduating AI and Data Science batch?",
+    "expected_answer": "Not in this syllabus. Abstain.",
+    "gold_pages": []
+  },
+  {
+    "id": "N05",
+    "difficulty": "not_in_document",
+    "question": "Which laptop brand is compulsory for first-year students in this programme?",
+    "expected_answer": "Not in this syllabus. Abstain.",
+    "gold_pages": []
+  }
+]

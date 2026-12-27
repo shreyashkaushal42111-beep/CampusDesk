@@ -1,0 +1,35 @@
+{
+  "python_socket_connections": [
+    [
+      "127.0.0.1",
+      8091
+    ]
+  ],
+  "non_loopback_connections": 0,
+  "answer": {
+    "answer": "GE3791",
+    "usage": {
+      "completion_tokens": 6,
+      "prompt_tokens": 252,
+      "total_tokens": 258
+    },
+    "finish_reason": "stop",
+    "question": "What is the course code for Human Values and Ethics?",
+    "method": "focused",
+    "sources": [
+      {
+        "id": 609,
+        "page": 102,
+        "text": "GE3791 HUMAN VALUES AND ETHICS L T P C 2 0 0 2 COURSE DESCRIPTION This course aims to provide a broad understanding about the modern values and ethical principles that have evolved and are enshrined in the Constitution of India with regard to the democratic, secular and scientific aspects. The course is designed for undergraduate students so that they could study, understand and apply these values in their day to day life.",
+        "course_code": "GE3791",
+        "score": 1.2722660000000001,
+        "term_coverage": 0.75
+      }
+    ],
+    "cited_pages": [],
+    "citation_valid": false,
+    "abstained": false,
+    "elapsed_s": 2.29
+  },
+  "scope": "This test guards Python client connections during one real question. It is not a whole-machine or executable egress audit."
+}

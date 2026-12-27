@@ -1,0 +1,17 @@
+{
+  "document_sha256": "c93d2726509c8006268a39e3d0d7d6b7c2283903779d490e0aee1b6f957b9b28",
+  "selected_model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "llama_release": "b7760",
+  "prompt_sha256": "f4634d3a2bcee8c9657ea9a46aacc65c1401ca9d4112fd7643bb8d7e794c7594",
+  "question_set_sha256": "d8dcaf3fca2ebb2216481c3322339412ae7757fe210ec20a3194a85f54c95998",
+  "core_tests_passed": 9,
+  "ui_checks": {
+    "desktop_1440px": true,
+    "mobile_390px_overflow": false,
+    "javascript_errors": 0
+  },
+  "portable_python_import_check": true,
+  "offline_client_probe": "One real query made only a loopback client connection; not a whole-machine egress audit.",
+  "portable_startup_after_prerequisite_check": "passed",
+  "application_source_sha256": "1dc280a093c2cc5338e09a90d255b79172b21fb78117a3d09f254d2faf8cdf4f"
+}
